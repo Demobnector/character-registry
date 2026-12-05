@@ -3,6 +3,25 @@ window.registerCharacter({
   name: "Natasha S. Vire",
   avatar: "avatar.png",  // Auto-resolves to ./characters/natasha/images/avatar.png
   initials: "NV",
+
+  // ---- Statistics page (stats.html) ----
+  combat: {
+    classification: "Combat Specialist",
+    rank: "S",
+    age: "24",
+    height: "169 cm",          // short version for the stats header
+    normal: {
+      physical: { strength: 88, defense: 84, reflexes: 99, speed: 96, stamina: 91 },
+      magical:  { manaCapacity: 96, magicOutput: 93, magicDamage: 94, magicDefense: 90 }
+    },
+    limitBreaker: {
+      rank: "SS",
+      duration: 180,           // seconds, or text like "Until exhaustion"
+      note: "Right Eye unsealed. Perception and combat output spike, but the strain rapidly exhausts her body.",
+      physical: { strength: 112, defense: 101, reflexes: 130, speed: 128, stamina: 104 },
+      magical:  { manaCapacity: 135, magicOutput: 140, magicDamage: 142, magicDefense: 118 }
+    }
+  },
   
   overview: {
 	// Required fields (still work)
@@ -47,8 +66,9 @@ Years of expedition work have refined her instincts, making experience her great
   
   stats: [
     { label: "Height", value: "5'6\"–5'7\"" },
-    { label: "Role", value: "Close-Range / Precision" },
-    { label: "Eye (L / R)", value: "Blue / Red" }
+    { label: "Role", value: "Close Combat / Ranged-Precision" },
+    { label: "Eye (L / R)", value: "Blue / Red" },
+    { label: "Race", value: "Human" }
   ],
   
   galleryCategories: {
@@ -65,6 +85,7 @@ Years of expedition work have refined her instincts, making experience her great
 
   
   gallery: [
+    { src: "casual_walk.png", title: "Whole Body Picture", date: "2026-11-17", category: "official", description: "Casually walking on the streets, then striking a pose." },
     { src: "righteye.png", title: "Right Eye Unsealed", date: "2025-07-05", category: "official", description: "Natasha reveals the eye she normally hides after deciding the situation can no longer be resolved through ordinary means." },
     { src: "monsterkillpose.png", title: "Mission Record Pose", date: "2024-05-14", category: "official", description: "She decides to take a picture and pose as a proof that the mission is done." },
     { src: "natasha.png", title: "Whole Body Picture", date: "2023-01-12", category: "official", description: "" },

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Character Statistics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Nunito:wght@300;400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/stats.css">
+</head>
+<body>
+<div id="app" class="stats-page">
+  <header id="topbar">
+    <a class="back-link" href="index.html">← Registry</a>
+    <div class="logo"><div class="dot"></div>STATISTICS</div>
+    <span class="tagline">// Power comparison</span>
+  </header>
+
+  <div class="stats-layout">
+    <aside class="picker">
+      <div class="picker-title">Character</div>
+      <div id="primary-list" class="picker-list"></div>
+      <div class="picker-title">Compare with</div>
+      <div id="compare-list" class="picker-list"></div>
+    </aside>
+
+    <main id="stats-main">
+      <div id="stats-empty" class="stats-empty">No characters with stats found. Add a <code>combat</code> block to a character's data.js.</div>
+      <div id="stats-view" hidden>
+        <section class="sheet-head">
+          <div class="sheet-id">
+            <div class="sheet-avatar" id="sheet-avatar"></div>
+            <div>
+              <h1 id="sheet-name"></h1>
+              <div class="sheet-class" id="sheet-class"></div>
+            </div>
+          </div>
+          <div class="sheet-facts" id="sheet-facts"></div>
+          <button id="lb-toggle" class="lb-toggle" aria-pressed="false">
+            <span class="lb-track"><span class="lb-knob"></span></span>
+            <span class="lb-label">Limit Breaker</span>
+          </button>
+        </section>
+
+        <section id="lb-banner" class="lb-banner" hidden>
+          <div class="lb-banner-main">
+            <span class="lb-banner-title">Limit Breaker active</span>
+            <span class="lb-banner-note" id="lb-note"></span>
+          </div>
+          <div class="lb-duration"><span id="lb-duration"></span><small>survivable duration</small></div>
+        </section>
+
+        <div class="legend" id="legend"></div>
+        <div id="groups"></div>
+        <section id="total-box" class="total-box"></section>
+      </div>
+    </main>
+  </div>
+</div>
+<script src="js/stats.js"></script>
+</body>
+</html>

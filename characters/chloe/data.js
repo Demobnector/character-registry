@@ -126,7 +126,7 @@ window.registerCharacter({
     trivia: [
       "Her default expression is so deadpan that classmates often think she is annoyed, even when she is completely relaxed.",
       "She almost always instinctively throws a peace sign whenever a camera is pointed at her by a close friend.",
-      "She was originally designed back in 2022 before receiving an updated look ahead of 2027.",
+      "She was originally designed back in 2022 before receiving an updated look ahead of 2026.",
       "Despite her cool exterior, she gets easily flustered when complimented unexpectedly."
     ],
 
